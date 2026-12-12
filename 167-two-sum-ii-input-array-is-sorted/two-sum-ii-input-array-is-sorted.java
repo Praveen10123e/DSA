@@ -1,22 +1,36 @@
 class Solution {
     public int[] twoSum(int[] nums, int target) {
-        int n = nums.length;
-        int l = 0;
-        int r = n-1;
-        int sum = 0;
+        //  int sum;
+        //  for(int i=0;i<nums.length;i++)
+        //  {
+        //      sum=0;
+        //      for(int j=i+1;j<nums.length;j++)
+        //      {
+        //          if(nums[i]+nums[j]==target)
+        //          {
+        //              return new int[]{i+1,j+1};
+        //          }
+        //      }
+        //  }
+        //  return new int[]{};
+        int l = nums.length;
 
-        while(l<r){
-            sum = nums[l] + nums[r];
-            if(sum==target){
-                return new int[] {l+1,r+1};
+        int left = 0;
+        int right = l-1;
+        while(left<right){
+            int sum = nums[left]+nums[right];
+            if(sum == target){
+                return new int[]{left+1,right+1};
+                
             }
             else if(sum<target){
-                l++;
+                left++;
             }
-            else if(sum>target){
-                r--;
+            else{
+                right--;
             }
         }
-        return new int[] {};
+            return new int[]{};        
     }
+    
 }
