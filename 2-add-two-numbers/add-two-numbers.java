@@ -14,22 +14,15 @@ class Solution {
         ListNode tail = dummy;
         int carry = 0;
         while(l1!=null && l2!=null){
-            if(carry == 0){
-                int sum = l1.val + l2.val;
-                int digit = sum %10;
-                carry = sum/10;
-                tail.next = new ListNode(digit);
-                tail = tail.next;
-
-            }
-            else{
+            
                 int sum = l1.val + l2.val+carry;
                 int digit = sum %10;
                 carry = sum/10;
                 tail.next = new ListNode(digit);
                 tail = tail.next;
-                
-            }
+
+            
+          
             l1 = l1.next;
             l2 = l2.next;
             
