@@ -6,8 +6,9 @@ class Solution {
 
         for(int i=0;i<l;i++)
         {
+            char ch = s.charAt(i);
             if(s.charAt(i)!='*'){
-                st.push(s.charAt(i));
+                st.push(ch);
             }
             else if(s.charAt(i)=='*'){
                 st.pop();
