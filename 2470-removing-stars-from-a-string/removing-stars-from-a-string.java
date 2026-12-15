@@ -2,7 +2,6 @@ class Solution {
     public String removeStars(String s) {
         Stack<Character> st = new Stack<>();
         int l = s.length();
-        String sp="";
 
         for(int i=0;i<l;i++)
         {
@@ -14,11 +13,12 @@ class Solution {
                 st.pop();
             }
         }
+        StringBuilder str = new StringBuilder();
         while(!st.empty())
         {
-            sp+=st.pop();
+            str.append(st.pop());
         }
-        String rev = new StringBuilder(sp).reverse().toString();
-        return rev;
+        
+        return str.reverse().toString();
     }
 }
