@@ -14,16 +14,13 @@ class Solution {
         {
             q.add(arr[i]);
         }
-        while(!q.isEmpty())
+        while(!st.isEmpty())
         {
             int r = q.poll();
             count++;
             if(!st.isEmpty() && r == st.peek()){
                 st.pop();
                 count = 0;
-            }
-            else if(st.isEmpty()){
-               
             }
             else{
                 q.add(r);
