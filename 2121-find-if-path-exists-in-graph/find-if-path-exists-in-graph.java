@@ -20,20 +20,18 @@ class Solution {
 
         q.offer(source);
         vis[source] = 1;
-        ArrayList<Integer> ans = new ArrayList<>();
-        ans.add(source);
+        
 
         while(!q.isEmpty()){
             int curr = q.poll();
             for(int next : adj.get(curr)) {
                 if(vis[next]==0){
-                    ans.add(next);
                     q.offer(next);
                     vis[next] = 1;
                 } 
             }       
         }
-        return ans.contains(destination)?true:false;
+        return vis[destination]==1?true:false;
         
     }
 }
